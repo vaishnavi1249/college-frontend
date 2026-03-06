@@ -32,6 +32,7 @@ function Login(){
 
     <input
      placeholder="Username"
+     value={username}
      onChange={(e)=>setUsername(e.target.value)}
     />
 
@@ -40,14 +41,18 @@ function Login(){
     <input
      type="password"
      placeholder="Password"
+     value={password}
      onChange={(e)=>setPassword(e.target.value)}
     />
 
     <br/>
 
-    <select onChange={(e)=>setRole(e.target.value)}>
+    <select
+     value={role}
+     onChange={(e)=>setRole(e.target.value)}
+    >
 
-     <option>Select Role</option>
+     <option value="">Select Role</option>
      <option value="ADMIN">ADMIN</option>
      <option value="STUDENT">STUDENT</option>
 
